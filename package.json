@@ -1,0 +1,29 @@
+{
+  "name": "servicio-inferencia-prolog",
+  "version": "1.0.0",
+  "description": "Servicio web de inferencia simbolica que ejecuta consultas Prolog sobre una base de conocimiento mediante una API REST en Node.js + Express (Tau Prolog).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "reporte": "node scripts/generar-reporte.js"
+  },
+  "keywords": [
+    "prolog",
+    "tau-prolog",
+    "logica",
+    "inferencia",
+    "express",
+    "api-rest",
+    "paradigmas"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1",
+    "tau-prolog": "^0.3.4"
+  },
+  "devDependencies": {
+    "pdfkit": "^0.18.0"
+  }
+}
